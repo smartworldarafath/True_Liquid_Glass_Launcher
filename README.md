@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/smartworldarafath/True_Liquid_Glass_Launcher/releases/latest/download/True_Liquid_Glass_Launcher_v3.0.0.apk"><b>Download APK (v3.0.0)</b></a> &bull;
   <a href="https://github.com/smartworldarafath/True_Liquid_Glass_Launcher/releases">All Releases</a> &bull;
+  <a href="#-showcase--live-demos">Showcase</a> &bull;
   <a href="#-core-features">Core Features</a> &bull;
   <a href="#-whats-new-in-v300">Changelog</a> &bull;
   <a href="#-built-in-native-widgets">Widgets</a> &bull;
@@ -80,6 +81,30 @@
 | :--- | :--- | :--- |
 | [**True_Liquid_Glass_Launcher_v3.0.0.apk**](https://github.com/smartworldarafath/True_Liquid_Glass_Launcher/releases/latest/download/True_Liquid_Glass_Launcher_v3.0.0.apk) | **Signed Release APK** | Ready-to-install `arm64-v8a` APK for Android 12L+ phones and tablets. |
 | [**All Releases**](https://github.com/smartworldarafath/True_Liquid_Glass_Launcher/releases) | **GitHub Releases** | Browse release notes, version history, and downloadable APK assets. |
+
+</div>
+
+---
+
+## 📸 Showcase & Live Demos
+
+<div align="center">
+
+### 🎬 Interactive Walkthroughs
+
+| Notification Center, Depth Clock & Widgets | Home Screen, App Library & Instant Search |
+| :---: | :---: |
+| <img src="art/media/demo-notification-center.webp" width="260" alt="Liquid Glass Notification Center & Depth Clock Demo" /> | <img src="art/media/demo-home-search.webp" width="260" alt="Home Screen, App Library & Instant Search Demo" /> |
+| <sub>Depth-effect clock, inline replies &amp; clock customizer &bull; <a href="art/media/demo-notification-center.mp4"><b>Full HD MP4</b></a></sub> | <sub>Glass folder expansion, page manager &amp; live search &bull; <a href="art/media/demo-home-search.mp4"><b>Full HD MP4</b></a></sub> |
+
+<br>
+
+### 🖼️ Screenshots
+
+| Liquid Glass Icons & Refractive Dock | Custom Glass Widgets & Theme Switcher |
+| :---: | :---: |
+| <img src="art/media/screenshot-icons.jpg" width="260" alt="Liquid Glass Icons and Dock Screenshot" /> | <img src="art/media/screenshot-widgets.webp" width="260" alt="Custom Liquid Glass Widgets Screenshot" /> |
+| <sub>Real-time refractive icons over live foliage wallpaper</sub> | <sub>Custom weather, map, clock &amp; theme switcher glass widgets</sub> |
 
 </div>
 
