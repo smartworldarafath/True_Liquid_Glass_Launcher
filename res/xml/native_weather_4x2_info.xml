@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/native_weather_4x2_description" android:minWidth="352.0dp" android:minHeight="168.0dp" android:updatePeriodMillis="0" android:initialLayout="@layout/native_widget_simple" android:configure="com.pau.liqlauncher.widgets.builtin.NativeWeatherConfigActivity" android:previewImage="@drawable/native_weather_4x2_preview" android:resizeMode="horizontal|vertical" android:minResizeWidth="76.0dp" android:minResizeHeight="76.0dp" android:widgetCategory="home_screen" android:targetCellWidth="4" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,44 @@
+version: 3.0.3
+apkFileName: True_Liquid_Glass_Launcher_v3.0.0.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 32
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 30
+  versionName: 3.0
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
+doNotCompress:
+- arsc
+- dex
+- png
+- so
+- META-INF/services/j8
+- META-INF/services/p50
+- META-INF/version-control-info.textproto
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- res/raw/aqd_0a2841c3fc.bin
+- res/raw/aqd_15079786fd.bin
+- res/raw/aqd_2c467ff6df.bin
+- res/raw/aqd_2c98f988c3.bin
+- res/raw/aqd_32b2719567.bin
+- res/raw/aqd_3ac62679ac.bin
+- res/raw/aqd_528e2309b9.bin
+- res/raw/aqd_568ae781ad.bin
+- res/raw/aqd_59507abcfb.bin
+- res/raw/aqd_89fb84bdae.bin
+- res/raw/aqd_95a2feba00.bin
+- res/raw/aqd_ab664b3fdb.bin
+- res/raw/aqd_b02cda6758.bin
+- res/raw/aqd_b917866df4.bin
+- res/raw/aqd_c4dbf8baf0.bin
+- res/raw/aqd_d35f6e67e0.bin
+- res/raw/aqd_de153d3a43.bin
+- res/raw/aqd_f12532bcc8.bin
+- res/raw/aqd_f41cfadb3d.bin
+- res/raw/aqd_ff62fdfc7c.bin

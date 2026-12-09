@@ -1,0 +1,2 @@
+.class public abstract Lsc0;
+.super Ljava/lang/Object;

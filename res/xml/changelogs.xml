@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+    <version name="3.0">
+        <section>Additions</section>
+        <change>Customizable Liquid Glass Notification Center.</change>
+        <change>Interactive shade with velocity-based animations.</change>
+        <change>App-based notification grouping.</change>
+        <change>Notification actions and inline message replies.</change>
+        <change>Notification snoozing with customizable durations.</change>
+        <change>Dedicated Notifications settings with badge and roundness customization.</change>
+        <change>Customizable Notification Center clock with independent depth effects.</change>
+        <change>Camera and flashlight shortcuts.</change>
+        <change>Expandable music playback controls in Notification Center.</change>
+        <change>Improved Liquid Glass merging and surface lighting.</change>
+        <change>Swipe-up gestures to expand supported widgets and app shortcuts.</change>
+        <change>Interactive Notification Stack widget.</change>
+        <change>Smart Widget with context-based content selection.</change>
+        <change>Individual depth effect customization for supported home elements.</change>
+        <change>Improved unified widget or icon editing interface.</change>
+        <change>Improved widget resizing and expansion animations.</change>
+        <section>Bug Fixes</section>
+        <change>Fixed Aquarium backgrounds and rounded corner clipping.</change>
+        <change>Fixed depth-map glitches during element transitions.</change>
+        <change>Fixed rectangular folder sizing and roundness.</change>
+        <change>Fixed incorrect app notification badge scaling.</change>
+        <change>Fixed notification dismissal synchronization with Android.</change>
+        <change>Improved widget refraction and transition performance.</change>
+    </version>
+    <version name="2.9">
+        <section>Additions</section>
+        <change>Minor fixes and performance improvement.</change>
+        <section>Bug Fixes</section>
+        <change>Stretching bug in app library and live refraction glitches</change>
+    </version>
+    <version name="2.8">
+        <section>Additions</section>
+        <change>Smoothness.</change>
+        <section>Bug Fixes</section>
+        <change>Improved performance and reduced glitches</change>
+    </version>
+    <version name="2.7">
+        <section>Additions</section>
+        <change>Instant widget content loading using cached snapshots.</change>
+        <change>Improved Performance benchmarking and automatic quality selection.</change>
+        <change>Native-resolution app labels across App Library, A-Z and App Drawer.</change>
+        <change>Improved rendering performance across devices.</change>
+        <change>Improved rendering efficiency and compatibility on older GPUs.</change>
+        <change>Optimized glass shader calculations without compromising visual quality.</change>
+        <change>Improved GPU geometry caching and reuse.</change>
+        <change>GPU-accelerated geometry transformations.</change>
+        <change>Reduced redundant geometry and texture uploads.</change>
+        <change>Independent backdrop caching for search and context menus.</change>
+        <change>Reduced GPU memory consumption.</change>
+        <change>Reduced redundant OpenGL operations.</change>
+        <change>Optimized Aquarium backdrop rendering and mipmap generation.</change>
+        <section>Bug Fixes</section>
+        <change>Fixed widgets occasionally appearing without their content.</change>
+        <change>Fixed low-resolution app labels after scrolling animations settle.</change>
+        <change>Addressed crashes when enabling 3D Wallpaper Parallax.</change>
+        <change>Fixed Performance benchmarking unnecessarily selecting 0%.</change>
+        <change>Improved widget visibility and synchronization.</change>
+        <change>Reduced stutters during App Library and A-Z transitions.</change>
+        <change>Minor visual glitches, stability improvements and bug fixes.</change>
+    </version>
+    <version name="2.6">
+        <section>Additions</section>
+        <change>3D Wallpaper Parallax.</change>
+        <change>Automatic depth map generation and caching.</change>
+        <change>New 3D Parallax controls in Motion settings.</change>
+        <change>Single Performance slider for finer control over quality and performance (Individual sliders are moved to advanced settings).</change>
+        <change>Improved rendering optimizations for lower-end devices.</change>
+        <change>Optimized Aquarium rendering.</change>
+        <change>Optimized glass rendering and backdrop processing.</change>
+        <change>Reduced texture memory consumption.</change>
+        <change>Efficient refraction and texture updates.</change>
+        <change>Optimized voice search orb animations.</change>
+        <change>Smoother transitions between Home and App Library.</change>
+        <change>Improved App Library preloading and cold-start performance.</change>
+        <change>Improved return-to-home animations.</change>
+        <change>Reduced redundant rendering and blur processing.</change>
+        <section>Bug Fixes</section>
+        <change>Fixed unintended merging of app icons in search results.</change>
+        <change>Stretched app icons now appear above neighboring icons across all search layouts.</change>
+        <change>Fixed inconsistent corner roundness of folder context menus.</change>
+        <change>Fixed inconsistent color opacity between app icons, launch animations and context menus.</change>
+        <change>Improved search bar synchronization with keyboard animations.</change>
+        <change>Fixed occasional search bar texture glitches in App Drawer.</change>
+        <change>Addressed performance drops after closing the voice search orb.</change>
+        <change>Improved widget synchronization during navigation.</change>
+        <change>Minor visual glitches, stability improvements and bug fixes.</change>
+    </version>
+    <version name="2.4">
+        <section>Additions</section>
+        <change>Real-time Widget Size slider (Home tab>Advanced settings).</change>
+        <change>Widget Size slider in Widgets tab and on home Grid>Shapes.</change>
+        <change>Widgets maintain aspect ratio when scaled.</change>
+        <change>Folders can be resized to available grid size.</change>
+        <change>Full-sized interactive app icons in resized folders.</change>
+        <change>Animated app rearrangement inside resized folders.</change>
+        <change>Drag apps directly out of resized folders.</change>
+        <change>Live rearrangement of App Library folders.</change>
+        <change>Drag App Library folders directly to Home.</change>
+        <change>Resized folders can be placed in the dock as 1x1 folders.</change>
+        <change>Added Show Search Bar toggle (Search tab).</change>
+        <change>Added independent Show Page Dots toggle.</change>
+        <change>Search gestures work even when the Search Bar is hidden.</change>
+        <change>App Library now responds to the UI Scale slider.</change>
+        <change>Improved UI scaling across the launcher.</change>
+        <change>Adaptive app capacity in narrow folders.</change>
+        <change>Automatic texture resolution fallback under memory pressure.</change>
+        <change>Updated Android build tools and dependencies.</change>
+        <change>Glass rendering performance optimizations.</change>
+        <change>Major bitmap and texture memory optimizations.</change>
+        <change>Improved icon atlas management.</change>
+        <section>Bug Fixes</section>
+        <change>Improved widget and folder resizing performance.</change>
+        <change>Improved swiping performance.</change>
+        <change>Reduced unnecessary widget texture captures.</change>
+        <change>Reduced delays when returning to Home.</change>
+        <change>Fixed wallpaper appearing before return animations.</change>
+        <change>Improved widget scaling within available grid space.</change>
+        <change>Fixed widgets growing when reducing UI Scale.</change>
+        <change>Fixed home icons shrinking at higher UI Scale.</change>
+        <change>Widget roundness now scales with UI Scale.</change>
+        <change>Improved resize arc touch targets.</change>
+        <change>Improved concentric folder roundness.</change>
+        <change>Consistent roundness across Home and App Library folders.</change>
+        <change>Improved padding and icon spacing in resized folders.</change>
+        <change>Fixed folder icons not stretching with the folder.</change>
+        <change>Improved folder name fade-out animation.</change>
+        <change>Smoother app and folder drop animations.</change>
+        <change>Fixed icons disappearing during folder drop animations.</change>
+        <change>Fixed folder removal animation.</change>
+        <change>Fixed folder removal Undo animation.</change>
+        <change>Duplicate apps can no longer be added to folders.</change>
+        <change>Improved live dock rearrangement.</change>
+        <change>Improved App Library icon sizing and spacing.</change>
+        <change>A-Z list icon size is now independent of App Library columns.</change>
+        <change>Improved live refraction while dragging App Library folders.</change>
+        <change>Improved app and folder long-press gesture priority.</change>
+        <change>Improved A-Z Search texture handling while typing.</change>
+        <change>Fixed Search page width with Side Dock enabled.</change>
+        <change>Improved Search settings reveal animations.</change>
+        <change>Search visibility settings now update the preview.</change>
+        <change>Updated deprecated display cutout handling.</change>
+        <change>Reduced memory spikes during icon loading.</change>
+        <change>Improved bitmap cache eviction.</change>
+        <change>Improved texture allocation failure recovery.</change>
+        <change>Addressed several out-of-memory crash paths.</change>
+        <change>Improved scroll stability.</change>
+        <change>Reduced ANR risk during font selection.</change>
+        <change>General stability improvements and minor bug fixes.</change>
+    </version>
+    <version name="2.2">
+        <section>Additions</section>
+        <change>Tablet UI optimizations.</change>
+        <section>Bug Fixes</section>
+        <change>Icon gap now works better.</change>
+        <change>Better landscape layouts on tablets.</change>
+        <change>Minor glitches and bug fixes.</change>
+    </version>
+    <version name="2.0">
+        <section>Additions</section>
+        <change>Resize mode like iOS.</change>
+        <change>Added Bento grid for built-in widgets picker.</change>
+        <change>Icons and folders can be resized individually.</change>
+        <change>Edit mode in tap and hold menu.</change>
+        <change>Remove or Resize icons now use blurred texture.</change>
+        <change>"Icon Size Inside Shape" slider under separate icon pack for App Libraries.</change>
+        <change>Native widgets are grouped by type in bento-style grids.</change>
+        <change>Performance optimizations for Easter Egg.</change>
+        <section>Bug Fixes</section>
+        <change>Search pill resize with UI scale slider.</change>
+        <change>Home icons no longer merge when idle at high UI scale.</change>
+        <change>Tapping buttons on system or third-party widgets no longer opens the widget fullscreen (Needs testing).</change>
+    </version>
+    <version name="1.9">
+        <section>Additions</section>
+        <change>Added Easter Egg widget.</change>
+        <change>Removed widgets page entirely when it is turned off.</change>
+        <change>Icon size inside shape slider, for separate icon pack.</change>
+        <change>Ability to add Easter Egg on dock background.</change>
+        <change>Minor graphical adjustments.</change>
+        <section>Bug Fixes</section>
+        <change>Repeated icons appearing for all apps.</change>
+        <change>App search bar texture glitch.</change>
+        <change>Dock icons stretch darkness fix.</change>
+        <change>Minor bug fixes.</change>
+    </version>
+    <version name="1.7">
+        <section>Additions</section>
+        <change>Added 2 new Analogue Clock widgets.</change>
+        <change>Performance optimizations during various transitions.</change>
+        <change>Minor transition animation changes.</change>
+        <change>Bug reporting now includes sharing logs and basic device details.</change>
+        <change>Optimized Gemini Orb animation.</change>
+        <change>Folder open close animation changes.</change>
+        <section>Bug Fixes</section>
+        <change>Repeated keyboard popup on some edge cases.</change>
+        <change>App search bar animation.</change>
+        <change>Minor visual glitches.</change>
+    </version>
+    <version name="1.6">
+        <section>Additions</section>
+        <change>Better black borders and rim lights.</change>
+        <change>Soft rim lights on clock.</change>
+        <change>Redesigned Search gesture and search page.</change>
+        <change>Better black borders and rim lights.</change>
+        <change>Some blur calculation changes.</change>
+        <change>Added Siri orb animation in Google search widget (experimental).</change>
+        <change>Keyboard open animation in App Library.</change>
+        <change>Many visual changes throughout the app.</change>
+        <change>Performance optimizations.</change>
+        <section>Bug Fixes</section>
+        <change>Stutter in scrolling in App lists page.</change>
+        <change>Minor bug fixes.</change>
+    </version>
+    <version name="1.4">
+        <section>Additions</section>
+        <change>Redesigned settings with 13 single-topic tabs and advanced options collapsed by default.</change>
+        <change>Settings search with fuzzy inputs.</change>
+        <change>Dock on/off toggle, separate for portrait and landscape orientation.</change>
+        <change>Changing dock rows keeps dock icons the same size.</change>
+        <change>Auto Rotate to Landscape toggle.</change>
+        <change>Restart Launcher and Reload Icons buttons.</change>
+        <change>Separate icon pack fo App library, App drawer and App list.</change>
+        <change>Custom icons are now included in backups.</change>
+        <change>Search pill opens into the search bar with the liquid morph.</change>
+        <section>Bug Fixes</section>
+        <change>Search text and icon now morph smoothly with the pill, stay above the glass and no longer flicker.</change>
+        <change>Search pill, its text and dots sit behind dragged widgets and icons and no longer glitch.</change>
+        <change>App Library and drawer search bar no longer turns black while a shape is stretched.</change>
+        <change>App Library and drawer search text now bounces with its pill on returning home.</change>
+        <change>Clock hours are now translated on localized devices.</change>
+        <change>Widget content follows stretching smoothly, including across the diagonal.</change>
+        <change>Stacked widgets no longer refract the previous widget, and their mask and label move and fade with the shape.</change>
+        <change>Widget picker scrolls smoothly, previews are not stretched and blur matches the widgets page.</change>
+        <change>Shapes no longer merge while stretching.</change>
+        <change>Fixed the red line through shapes (needs testing).</change>
+        <change>Fixed jagged, pixelated or outlined icon edges (needs testing).</change>
+        <change>Emoji keep their own colors in labels and text.</change>
+        <change>Smoother app drawer swipe and staggering animations.</change>
+        <change>Settings preview no longer flashes the previous page's labels after a page swipe.</change>
+    </version>
+    <version name="1.3">
+        <section>Launcher</section>
+        <change>Liquid Glass home screen with automatic glass shapes for every icon, widget and the dock.</change>
+        <change>Two home styles: pages with App Library or vertical app drawer.</change>
+        <change>Live preview settings in app.</change>
+        <change>Edit mode with a live grid panel for icon size, artwork scale and roundness.</change>
+        <change>Glass refraction for wallpaper, widgets and labels, including inside menus and cards.</change>
+        <change>Touch wobble and stretch for glass shapes, with overscroll stretch.</change>
+        <change>Tap and hold menus for icons, widgets and empty spaces.</change>
+        <change>While dragging, tap other icons with another finger to pick them up together, hold to create a folder with selected shapes.</change>
+        <change>Hold a dragged icon over another icon to create a folder.</change>
+        <change>App Library with folder cards, A–Z list view and search.</change>
+        <change>Separate home layout on the inner display of foldables (needs testing).</change>
+        <change>Adaptive app open close animations.</change>
+        <change>All the animations are non linear and adaptive.</change>
+        <change>Adaptive luminance on text.</change>
+        <section>Widgets</section>
+        <change>All the widgets are inside glass and adaptive.</change>
+        <change>Stacked widgets: drop a widget on another of the same size, then swipe to switch (Horizontal or Vertical).</change>
+        <change>Widgets open with the same animation as apps.</change>
+        <change>Live resize preview that moves nearby icons and widgets.</change>
+        <change>Each widget supports local roundness.</change>
+        <change>Built-in Music, Weather, Calendar, Battery and Google Search widgets.</change>
+        <change>Built-in widgets adapt their layout to any size</change>
+        <change>Built-in widget text and icons adapt to the wallpaper brightness.</change>
+        <change>Separate widget picker card and a dedicated widgets page.</change>
+        <section>Performance</section>
+        <change>Wallpaper and glass resolution controls in last tab inside the app (adjust accordingly).</change>
+        <change>Built-in benchmark is experimental and may not give perfect results.</change>
+    </version>
+</changelogs>
